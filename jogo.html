@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Corrida 🏁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Menu de Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🏁 CORRIDA RÁPIDA</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="jogo.html" class="nav-link active">Jogar</a></li>
+                <li><a href="desenvolvedores.html" class="nav-link">Desenvolvedores</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Página do Jogo -->
+    <main class="container jogo-container">
+        <section class="jogo-section">
+            <!-- Tela de Seleção de Modo -->
+            <div id="tela-modo" class="tela-modo">
+                <h2>🎮 Escolha o Modo de Jogo</h2>
+                <p class="instrucao">Selecione como deseja jogar</p>
+                
+                <div class="modo-grid">
+                    <div class="modo-card">
+                        <h3>🤖 Solo</h3>
+                        <p>Compete contra a IA em uma corrida emocionante com 4 voltas</p>
+                        <button id="btn-solo" class="btn-modo">Jogar Solo</button>
+                    </div>
+
+                    <div class="modo-card">
+                        <h3>👥 Multiplayer Local</h3>
+                        <p>Compete contra um amigo na mesma máquina com 4 voltas</p>
+                        <button id="btn-multiplayer" class="btn-modo">Jogar 2 Jogadores</button>
+                    </div>
+
+                    <div class="modo-card">
+                        <h3>🏆 Campeonato</h3>
+                        <p>Participe de um torneio com todos os 17 personagens</p>
+                        <button id="btn-campeonato" class="btn-modo">Iniciar Campeonato</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tela de Seleção de Personagens -->
+            <div id="tela-selecao" class="tela-selecao" style="display: none;">
+                <h2>🏎️ Selecione seu Personagem!</h2>
+                <p class="instrucao">Clique em um personagem para começar a corrida</p>
+                
+                <div class="personagens-grid">
+                    <div class="personagem-select" data-personagem="vitor">
+                        <img src="img/vitor.png" alt="Vitor" class="avatar-personagem">
+                        <h3>Vitor</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="enzo">
+                        <img src="img/enzo.png" alt="Enzo" class="avatar-personagem">
+                        <h3>Enzo</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="cyllas">
+                        <img src="img/cyllas.png" alt="Cyllas" class="avatar-personagem">
+                        <h3>Cyllas</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="bruno">
+                        <img src="img/bruno.png" alt="Bruno" class="avatar-personagem">
+                        <h3>Bruno</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="kayke">
+                        <img src="img/kayke.png" alt="Kayke" class="avatar-personagem">
+                        <h3>Kayke</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="gabriel">
+                        <img src="img/gabriel.png" alt="Gabriel" class="avatar-personagem">
+                        <h3>Gabriel</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="michael">
+                        <img src="img/micael.png" alt="Micael" class="avatar-personagem">
+                        <h3>Micael</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="davi">
+                        <img src="img/davi.png" alt="Davi" class="avatar-personagem">
+                        <h3>Davi</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="diego">
+                        <img src="img/diego.png" alt="Diego" class="avatar-personagem">
+                        <h3>Diego</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="arthur">
+                        <img src="img/artur.png" alt="Artur" class="avatar-personagem">
+                        <h3>Artur</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="pedro">
+                        <img src="img/pedro.png" alt="Pedro" class="avatar-personagem">
+                        <h3>Pedro</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="macari">
+                        <img src="img/macari.png" alt="Macari" class="avatar-personagem">
+                        <h3>Macari</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="erick">
+                        <img src="img/erick.png" alt="Erick" class="avatar-personagem">
+                        <h3>Erick</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="ryan">
+                        <img src="img/rian.png" alt="Rian" class="avatar-personagem">
+                        <h3>Rian</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="igor">
+                        <img src="img/igor.png" alt="Igor" class="avatar-personagem">
+                        <h3>Igor</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+
+                    <div class="personagem-select" data-personagem="andre">
+                        <img src="img/andre.png" alt="André" class="avatar-personagem">
+                        <h3>André</h3>
+                        <button class="btn-select">Escolher</button>
+                    </div>
+                </div>
+
+                <div class="info-controles">
+                    <p><strong>⌨️ Controles:</strong> Use as setas ← → para acelerar/desacelerar</p>
+                </div>
+            </div>
+
+            <!-- Tela de Chaveamento do Campeonato -->
+            <div id="tela-chaveamento" class="tela-chaveamento" style="display: none;">
+                <h2>🏆 CHAVEAMENTO DO CAMPEONATO 🏆</h2>
+                <div id="chaveamento-container" class="chaveamento-container">
+                    <!-- Preenchido por JavaScript -->
+                </div>
+                <div class="botoes-campeonato">
+                    <button id="btn-proximo-confronto" class="btn-acao">▶️ Próximo Confronto</button>
+                    <button id="btn-voltar-campeonato" class="btn-voltar">⬅️ Voltar ao Menu</button>
+                </div>
+            </div>
+
+            <!-- Tela do Jogo -->
+            <div id="tela-jogo" class="tela-jogo" style="display: none;">
+                <div class="info-jogo">
+                    <div class="placar">
+                        <h3>Sua Posição</h3>
+                        <p id="posicao-jogador" class="posicao">0%</p>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="placar">
+                        <h3>Oponente</h3>
+                        <p id="posicao-ia" class="posicao">0%</p>
+                    </div>
+                </div>
+
+                <div id="contador-voltas" class="contador-voltas">Volta 1/4</div>
+
+                <div class="pista-corrida">
+                    <div class="linha-chegada">CHEGADA</div>
+                    
+                    <div class="faixa-corrida">
+                        <div class="pista" id="pista-jogador">
+                            <img class="personagem" id="jogador" src="" alt="Jogador">
+                        </div>
+                        <div class="pista" id="pista-ia">
+                            <img class="personagem" id="ia" src="" alt="Oponente">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-status">
+                    <p id="status-jogo" class="status">Use as setas ← → para se mover!</p>
+                </div>
+
+                <div class="botoes-acao">
+                    <button id="btn-reiniciar" class="btn-reiniciar" style="display: none;">🔄 Jogar Novamente</button>
+                    <button id="btn-voltar" class="btn-voltar">⬅️ Voltar à Seleção</button>
+                </div>
+            </div>
+
+            <!-- Tela de Resultado -->
+            <div id="tela-resultado" class="tela-resultado" style="display: none;">
+                <div class="resultado-container">
+                    <h2 id="titulo-resultado">Você Venceu! 🎉</h2>
+                    <div id="detalhes-resultado" class="detalhes-resultado">
+                        <!-- Preenchido por JavaScript -->
+                    </div>
+                    
+                    <div id="historico-container" class="historico-container" style="display: none;">
+                        <h3>📊 Seus Melhores Tempos</h3>
+                        <div id="lista-historico" class="lista-historico">
+                            <!-- Preenchido por JavaScript -->
+                        </div>
+                    </div>
+
+                    <div class="botoes-resultado">
+                        <button id="btn-novamente" class="btn-jogar">▶️ Jogar Novamente</button>
+                        <button id="btn-voltar-selecao" class="btn-voltar">⬅️ Voltar à Seleção</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <p>&copy; 2026 - Jogo de Corrida. Todos os direitos reservados. <a href="desenvolvedores.html">Créditos</a></p>
+    </footer>
+
+    <!-- Script do Jogo -->
+    <script src="jogo.js"></script>
+</body>
+</html>
