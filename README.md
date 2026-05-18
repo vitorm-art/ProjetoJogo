@@ -33,22 +33,22 @@ jogo-corrida/
 
 ## 🎮 Personagens Disponíveis (17 Pilotos)
 
-1. **👨‍💼 Vitor** - Velocidade: ⭐⭐⭐☆☆
-2. **🧑‍🎨 Enzo** - Velocidade: ⭐⭐⭐⭐☆
-3. **🧑‍💻 Cyllas** - Velocidade: ⭐⭐⭐⭐⭐
-4. **🧑‍🔧 Bruno** - Velocidade: ⭐⭐⭐⭐☆
-5. **🏃 Kayke** - Velocidade: ⭐⭐⭐⭐⭐
-6. **🧑‍🎓 Gabriel** - Velocidade: ⭐⭐⭐⭐☆
-7. **💪 Michael** - Velocidade: ⭐⭐⭐⭐⭐
-8. **🧑‍⚕️ Davi** - Velocidade: ⭐⭐⭐⭐☆
-9. **⛹️ Diego** - Velocidade: ⭐⭐⭐⭐⭐
-10. **🧑‍🚀 Arthur** - Velocidade: ⭐⭐⭐⭐☆
-11. **🧑‍🌾 Pedro** - Velocidade: ⭐⭐⭐⭐☆
-12. **🎯 Macari** - Velocidade: ⭐⭐⭐⭐⭐
-13. **🎸 Erick** - Velocidade: ⭐⭐⭐⭐☆
-14. **🚴 Ryan** - Velocidade: ⭐⭐⭐⭐⭐
-15. **🎮 Igor** - Velocidade: ⭐⭐⭐⭐⭐
-16. **⚽ André** - Velocidade: ⭐⭐⭐⭐☆
+1. **👨‍💼 Vitor** 
+2. **🧑‍🎨 Enzo** 
+3. **🧑‍💻 Cyllas** 
+4. **🧑‍🔧 Bruno** 
+5. **🏃 Kayke**
+6. **🧑‍🎓 Gabriel**
+7. **💪 Michael**
+8. **🧑‍⚕️ Davi** 
+9. **⛹️ Diego** 
+10. **🧑‍🚀 Arthur**
+11. **🧑‍🌾 Pedro** 
+12. **🎯 Macari**
+13. **🎸 Erick** 
+14. **🚴 Ryan** 
+15. **🎮 Igor** 
+16. **⚽ André** 
 
 ## ⌨️ Controles
 
